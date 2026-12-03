@@ -44,6 +44,7 @@
 ### 🔥 운영중
 
 #### 🫧 **Bloopies 말랑한 수박게임 (2026.01 ~ )**
+- [웹사이트](https://apps.yunseok.com/)
 - [다운로드](https://bloopies.onelink.me/ulHz/)
 
 ---
